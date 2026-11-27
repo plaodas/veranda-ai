@@ -1,0 +1,22 @@
+No broken requirements found.
+test_preprocess_removes_annotations_and_retains_author_text (test_phase0a.DataTests.test_preprocess_removes_annotations_and_retains_author_text) ... ok
+test_raw_and_derived_files_are_reproducible (test_phase0a.DataTests.test_raw_and_derived_files_are_reproducible) ... ok
+test_split_covers_text_and_vocabulary_is_train_only (test_phase0a.DataTests.test_split_covers_text_and_vocabulary_is_train_only) ... ok
+test_unclassified_annotation_reports_source_line (test_phase0a.DataTests.test_unclassified_annotation_reports_source_line) ... ok
+test_windows_keep_the_next_character_in_each_section (test_phase0a.DataTests.test_windows_keep_the_next_character_in_each_section) ... ok
+test_attention_is_causal (test_phase0a.ModelTests.test_attention_is_causal) ... ok
+test_generation_repeats_for_all_three_seeds (test_phase0a.ModelTests.test_generation_repeats_for_all_three_seeds) ... ok
+test_seed_initialization_and_parameter_count (test_phase0a.ModelTests.test_seed_initialization_and_parameter_count) ... ok
+test_time_limit_saves_step_zero (test_phase0a.ModelTests.test_time_limit_saves_step_zero) ... ok
+test_train_saves_step_zero_and_final_then_generate_with_bundle_only (test_phase0a.ModelTests.test_train_saves_step_zero_and_final_then_generate_with_bundle_only) ... ok
+test_validation_loss_counts_only_known_targets_in_primary_metric (test_phase0a.ModelTests.test_validation_loss_counts_only_known_targets_in_primary_metric) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.076s
+
+OK
+SIGINT: stopped at step 1, generated a saved snapshot
+SIGTERM: stopped at step 1, generated a saved snapshot
+Offline probe: isolated network namespace, loopback only, external connectivity blocked, no training data in bundle
+Step 000000: all 6 generated samples match byte-for-byte
+Step 000050: all 6 generated samples match byte-for-byte

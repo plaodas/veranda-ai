@@ -1,0 +1,15 @@
+/.venv/
+__pycache__/
+
+/data/raw/
+/data/processed/
+/data/manifest.json
+/review/
+/runs/*
+!/runs/seed-s-phase0a/
+!/runs/seed-s-phase0b/
+/runs/**/.lock
+/runs/**/.pending-*
+/runs/**/training.json
+/runs/**/vocab.json
+*.safetensors
