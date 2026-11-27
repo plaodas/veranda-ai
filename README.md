@@ -41,4 +41,6 @@ python3 -m venv .venv
 
 ## ライセンス
 
-コードのライセンスは検討中で、候補は MIT です。学習資源と参考実装の出典・利用条件は [REFERENCES.md](REFERENCES.md) を参照してください。
+育成・取得・前処理を含む Veranda AI のコードは [MIT License](LICENSE) で公開します。
+
+実験記録・栽培日誌・生成結果の再利用条件は未設定です。学習資源と参考実装の出典・利用条件は [REFERENCES.md](REFERENCES.md) を参照してください。
