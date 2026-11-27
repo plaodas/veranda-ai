@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "run_sha256": "50bda8b93c7964f35de945e63d4cd76452d309b3cdd07cac34d314e4c55ec024",
+  "parent_sha256": "4c1546aea8e27fd180d84cd2d28be35695ce4933951013f798df2672058857b8",
+  "step": 100,
+  "training_characters": 51200,
+  "training_seconds": 0.7884972850001759,
+  "files": {
+    "model.safetensors": "50d34643ae5571c06d4d99559f1f683b7b5c18731cc98a23ba359aae8b5e6ad7",
+    "observation.json": "7521da409073bac0a64229f5eb95793331e3ab89cad1136984a95488bce59157",
+    "samples.json": "4b821827dfb5375773c4794860b97a279f3e3bd8ac026818eacc54e8743196de",
+    "training.json": "417fbb946ec0cb8547551f3244cf0522b90e557b5c5d5fce77e40458fbea3e60",
+    "training.safetensors": "5e1c2ee95992ebc2f53eea7826b92b162899b4828dc69021f96934fa218a20b2"
+  }
+}

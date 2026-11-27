@@ -1,0 +1,48 @@
+{
+  "initial_step": 50,
+  "step": 5000,
+  "training_characters": 2560000,
+  "training_seconds": 37.35408120101329,
+  "reason": "max_steps",
+  "checkpoint_sha256": "6d751c7063ec4eaf5d47ca9a4f4cbf2efd4b5d09fd6fdd952d1d8fbf9c7b0c3d",
+  "max_steps": 5000,
+  "max_seconds": 900.0,
+  "observation_steps": [
+    0,
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "session_elapsed_seconds": 39.992058894000365,
+  "observation_durations": [
+    {
+      "step": 100,
+      "seconds": 0.3955208520001179
+    },
+    {
+      "step": 200,
+      "seconds": 0.4092912390001402
+    },
+    {
+      "step": 500,
+      "seconds": 0.375524201999724
+    },
+    {
+      "step": 1000,
+      "seconds": 0.33136898199973075
+    },
+    {
+      "step": 2000,
+      "seconds": 0.31755880000036996
+    },
+    {
+      "step": 5000,
+      "seconds": 0.3044724110000061
+    }
+  ],
+  "session_cpu_process_seconds": 124.29503949999999
+}

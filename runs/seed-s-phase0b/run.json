@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "individual_id": "seed-s-phase0b",
+  "model": {
+    "vocab_size": 1890,
+    "width": 40,
+    "heads": 4,
+    "layers": 1,
+    "context": 64
+  },
+  "parameter_count": 97600,
+  "training": {
+    "threads": 3,
+    "batch_size": 8,
+    "evaluation_windows": 64,
+    "seed": 42,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0
+  },
+  "generation": {
+    "prompt": "民藝",
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "temperature": 0.8,
+    "top_k": 20,
+    "new_characters": 120
+  },
+  "initialization": "Phase 0A Seed-S; normal(mean=0,std=0.02) and LayerNorm defaults",
+  "data": {
+    "manifest_sha256": "53837f921e9036e5b6def860a51cfd8a51717a7e0b90a82b58488a8c86907324",
+    "files": {
+      "processed/corpus.txt": "d5a18d280bcaea2b25c1ac4a4aca144231007f4ce39afeff216990470dd95c0c",
+      "processed/train.txt": "1fd998cbf270c675fee401e7b3866d077559a4bad19437264e8fb79823bda4c7",
+      "processed/validation.txt": "5b05783734027d59d297e0700dab0bfaf41db3c2979359281dcaf011d66a2172",
+      "processed/vocab.json": "f26741c80354233b25925d6b6bff599ba87979692529f641c90bbeef614d18a7",
+      "raw/54957_ruby_54016.zip": "5e813379dbb82f5a05408b29420893e5d7c82a75269a5e1187ecbf184927d412",
+      "raw/kogeino_michi.txt": "9559fc67bdff6b8457771c18f0b70a695aada7e442d34a3616cf980986c54b64"
+    }
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 3,
+    "python": "3.12.3",
+    "libraries": {
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "filelock": "4.3.1",
+      "fsspec": "2026.9.0",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "pip": "24.0",
+      "safetensors": "0.8.0",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "torch": "2.14.1+cpu",
+      "typing_extensions": "4.16.0"
+    }
+  },
+  "started_at": "2026-11-26T22:41:17.717697+09:00",
+  "code": {
+    "git_head": "59f4c17c89161e62c02d1ece5cb0d9f8e620fca4",
+    "file_sha256": {
+      "veranda/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veranda/checkpoint.py": "95fbdf933b7948e7d331b255e1e84dc6aae6e75d8faf7723474717903121f154",
+      "veranda/data.py": "a26ce61183c79eebf16beb58da07b0147548782b985b6f79217a4ee91ad90700",
+      "veranda/experiment.py": "538b063f572694de8a495b87d06537eda939d228acb45d3ba9cc26be0aea7be7",
+      "veranda/model.py": "1f4df9c7721e1c72166fc2be03c2546740653154bf3015c472239c6c75e67bfe",
+      "veranda/overlap.py": "cda78fdddce2f7f3b4daf7d6e0e6a0497679dfa0320d3dda7e296cd74ce8a292",
+      "veranda/rooting.py": "8b85570713782a41b28738db8d35c7fa34fd0398e738507711fabaeb86edf510",
+      "requirements.lock": "39f0028add6fabd689ab14dd9891ca5c78a61f67c3912de2f2c8c836215419da"
+    }
+  }
+}

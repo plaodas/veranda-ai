@@ -1,0 +1,7 @@
+step 100: train 6.1836, validation known 6.2810
+step 200: train 5.3574, validation known 5.5270
+step 500: train 4.7294, validation known 5.0075
+step 1000: train 4.1335, validation known 4.6732
+step 2000: train 3.7298, validation known 4.4832
+step 5000: train 3.3702, validation known 4.3526
+Stopped at step 5000 (max_steps)

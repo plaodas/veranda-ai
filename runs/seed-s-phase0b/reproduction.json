@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "settings": {
+    "model": true,
+    "training": true,
+    "generation": true,
+    "data": true,
+    "environment": true,
+    "parameter_count": true
+  },
+  "observations": [
+    {
+      "step": 0,
+      "checkpoint_sha256": "11dc496cc1222601521b763a27de95e65b3029c2444a788cf7996b4f42114d53",
+      "phase0a_model_sha256": "049052daf94294b9831b9522a739eb702a846b7f50b50f498c79cb4f7260cd89",
+      "phase0b_model_sha256": "049052daf94294b9831b9522a739eb702a846b7f50b50f498c79cb4f7260cd89",
+      "model_identical": true,
+      "metrics_identical": true,
+      "evaluation_offsets_identical": true,
+      "generated_json_identical": true
+    },
+    {
+      "step": 50,
+      "checkpoint_sha256": "4c1546aea8e27fd180d84cd2d28be35695ce4933951013f798df2672058857b8",
+      "phase0a_model_sha256": "8605d19264242c0b81e19e77729be03143e4faccd0590f839f9e6b5c4986178f",
+      "phase0b_model_sha256": "8605d19264242c0b81e19e77729be03143e4faccd0590f839f9e6b5c4986178f",
+      "model_identical": true,
+      "metrics_identical": true,
+      "evaluation_offsets_identical": true,
+      "generated_json_identical": true
+    }
+  ]
+}
