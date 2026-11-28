@@ -1,0 +1,33 @@
+{
+  "step": 50,
+  "training_characters": 25600,
+  "training_seconds": 0.34168691001832485,
+  "batch_prefix_sha256": "24b4fedb65a76ff52d80294d4cdc4ddc57b859c8723aaabbed564b86002bca32",
+  "reason": "max_steps",
+  "initial_step": 0,
+  "max_steps": 50,
+  "max_seconds": 120.0,
+  "observation_steps": [
+    0,
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "checkpoint_sha256": "46cec11cf09185e4d63cc92f1e889852124852838ce7569cc21815e8aa2b86a1",
+  "observations": [
+    {
+      "step": 0,
+      "seconds": 1.855567313003121
+    },
+    {
+      "step": 50,
+      "seconds": 2.1097756829985883
+    }
+  ],
+  "session_elapsed_seconds": 5.459001401002752,
+  "session_cpu_process_seconds": 12.2898401
+}

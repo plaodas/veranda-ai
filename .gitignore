@@ -8,6 +8,8 @@ __pycache__/
 /runs/*
 !/runs/seed-s-phase0a/
 !/runs/seed-s-phase0b/
+!/runs/phase1/
+/runs/phase1/private/
 /runs/**/.lock
 /runs/**/.pending-*
 /runs/**/training.json

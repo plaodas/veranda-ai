@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img">
+<title>Pairwise character-frequency divergence</title>
+<rect width="100%" height="100%" fill="#fbfbf8"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="34" font-size="23" text-anchor="start" fill="#242d36">Pairwise character-frequency divergence</text>
+<text x="30" y="64" font-size="13" text-anchor="start" fill="#242d36">Jensen–Shannon divergence (bits)</text>
+<path d="M88 350.0H795" stroke="#d8dbd8"/>
+<text x="78" y="354.0" font-size="13" text-anchor="end" fill="#242d36">0</text>
+<path d="M88 286.0H795" stroke="#d8dbd8"/>
+<text x="78" y="290.0" font-size="13" text-anchor="end" fill="#242d36">0.168</text>
+<path d="M88 222.0H795" stroke="#d8dbd8"/>
+<text x="78" y="226.0" font-size="13" text-anchor="end" fill="#242d36">0.336</text>
+<path d="M88 158.0H795" stroke="#d8dbd8"/>
+<text x="78" y="162.0" font-size="13" text-anchor="end" fill="#242d36">0.504</text>
+<path d="M88 94.0H795" stroke="#d8dbd8"/>
+<text x="78" y="98.0" font-size="13" text-anchor="end" fill="#242d36">0.671</text>
+<text x="88.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">0</text>
+<text x="189.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">50</text>
+<text x="290.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">100</text>
+<text x="391.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">200</text>
+<text x="492.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">500</text>
+<text x="593.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">1,000</text>
+<text x="694.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">2,000</text>
+<text x="795.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">5,000</text>
+<text x="441.5" y="404" font-size="13" text-anchor="middle" fill="#242d36">Step · evenly spaced observations</text>
+<polyline points="88.0,109.2 189.0,246.6 290.0,297.4 391.0,339.3 492.0,342.5 593.0,343.5 694.0,342.4 795.0,341.5" fill="none" stroke="#276b99" stroke-width="2.2"/>
+<circle cx="88.0" cy="109.2" r="3.5" fill="#276b99"/>
+<circle cx="189.0" cy="246.6" r="3.5" fill="#276b99"/>
+<circle cx="290.0" cy="297.4" r="3.5" fill="#276b99"/>
+<circle cx="391.0" cy="339.3" r="3.5" fill="#276b99"/>
+<circle cx="492.0" cy="342.5" r="3.5" fill="#276b99"/>
+<circle cx="593.0" cy="343.5" r="3.5" fill="#276b99"/>
+<circle cx="694.0" cy="342.4" r="3.5" fill="#276b99"/>
+<circle cx="795.0" cy="341.5" r="3.5" fill="#276b99"/>
+<text x="280" y="64" font-size="13" text-anchor="middle" fill="#276b99">042 / 043</text>
+<polyline points="88.0,108.5 189.0,248.7 290.0,279.1 391.0,346.7 492.0,345.4 593.0,346.5 694.0,342.7 795.0,340.9" fill="none" stroke="#a44325" stroke-width="2.2"/>
+<circle cx="88.0" cy="108.5" r="3.5" fill="#a44325"/>
+<circle cx="189.0" cy="248.7" r="3.5" fill="#a44325"/>
+<circle cx="290.0" cy="279.1" r="3.5" fill="#a44325"/>
+<circle cx="391.0" cy="346.7" r="3.5" fill="#a44325"/>
+<circle cx="492.0" cy="345.4" r="3.5" fill="#a44325"/>
+<circle cx="593.0" cy="346.5" r="3.5" fill="#a44325"/>
+<circle cx="694.0" cy="342.7" r="3.5" fill="#a44325"/>
+<circle cx="795.0" cy="340.9" r="3.5" fill="#a44325"/>
+<text x="430" y="64" font-size="13" text-anchor="middle" fill="#a44325">042 / 044</text>
+<polyline points="88.0,110.8 189.0,258.4 290.0,277.2 391.0,339.4 492.0,343.6 593.0,341.1 694.0,342.3 795.0,340.6" fill="none" stroke="#35734c" stroke-width="2.2"/>
+<circle cx="88.0" cy="110.8" r="3.5" fill="#35734c"/>
+<circle cx="189.0" cy="258.4" r="3.5" fill="#35734c"/>
+<circle cx="290.0" cy="277.2" r="3.5" fill="#35734c"/>
+<circle cx="391.0" cy="339.4" r="3.5" fill="#35734c"/>
+<circle cx="492.0" cy="343.6" r="3.5" fill="#35734c"/>
+<circle cx="593.0" cy="341.1" r="3.5" fill="#35734c"/>
+<circle cx="694.0" cy="342.3" r="3.5" fill="#35734c"/>
+<circle cx="795.0" cy="340.6" r="3.5" fill="#35734c"/>
+<text x="580" y="64" font-size="13" text-anchor="middle" fill="#35734c">043 / 044</text>
+</g></svg>

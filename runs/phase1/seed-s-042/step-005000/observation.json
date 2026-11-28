@@ -1,0 +1,1986 @@
+{
+  "step": 5000,
+  "training_characters": 2560000,
+  "training_seconds": 36.69650289590936,
+  "batch_prefix_sha256": "fb1ba91c199e817cf45b94d49b4578dd8e56ca74d9e3a6a80d6bfb89a8ae66b8",
+  "metrics": {
+    "train": {
+      "loss_all": 3.3702107071876526,
+      "loss_known": 3.3702107071876526,
+      "unk_rate": 0.0,
+      "target_count": 4096,
+      "known_target_count": 4096
+    },
+    "validation": {
+      "loss_all": 4.495032340288162,
+      "loss_known": 4.3525614390252425,
+      "unk_rate": 0.01708984375,
+      "target_count": 4096,
+      "known_target_count": 4026
+    }
+  },
+  "evaluation_start_offsets": {
+    "train": [
+      0,
+      2154,
+      4376,
+      6531,
+      8685,
+      10840,
+      13128,
+      15346,
+      17693,
+      19911,
+      22194,
+      24412,
+      26637,
+      28792,
+      30882,
+      32973,
+      35063,
+      37154,
+      39244,
+      41334,
+      43425,
+      45515,
+      47670,
+      49760,
+      51921,
+      54076,
+      56166,
+      58321,
+      60475,
+      62565,
+      64656,
+      66810,
+      68901,
+      71138,
+      73229,
+      75447,
+      77601,
+      79756,
+      81986,
+      84141,
+      86295,
+      88385,
+      90540,
+      92694,
+      94923,
+      97141,
+      99359,
+      101578,
+      103732,
+      105887,
+      108119,
+      110338,
+      112428,
+      114582,
+      116801,
+      118955,
+      121046,
+      123136,
+      125226,
+      127317,
+      129407,
+      131498,
+      133588,
+      135679
+    ],
+    "validation": [
+      0,
+      486,
+      973,
+      1459,
+      1946,
+      2432,
+      2919,
+      3405,
+      3892,
+      4378,
+      4865,
+      5351,
+      5838,
+      6324,
+      6811,
+      7297,
+      7784,
+      8270,
+      8757,
+      9243,
+      9730,
+      10217,
+      10703,
+      11190,
+      11676,
+      12163,
+      12649,
+      13136,
+      13622,
+      14109,
+      14595,
+      15082,
+      15568,
+      16055,
+      16541,
+      17028,
+      17514,
+      18001,
+      18487,
+      18974,
+      19460,
+      19947,
+      20434,
+      20920,
+      21407,
+      21893,
+      22380,
+      22866,
+      23353,
+      23839,
+      24326,
+      24812,
+      25299,
+      25785,
+      26272,
+      26758,
+      27245,
+      27731,
+      28218,
+      28704,
+      29191,
+      29677,
+      30164,
+      30651
+    ]
+  },
+  "reference_sha256": "39e78cb34cc33b4d2f3b9f110c8ffcd7b2f85317d03f7347b2bc969798d1a4c9",
+  "batch_table_sha256": "3e8e2288f00f987f4bd40a13bc5d5cebbd579da0337f7ec767ade168b3c9d394",
+  "dataset_equivalent_repetitions": 18.85902876001886,
+  "observed_at": "2026-11-28T13:18:07.291221+09:00",
+  "cultivation_elapsed_days": 0.0007084730439814815,
+  "session_elapsed_seconds": 48.606871703999786,
+  "session_cpu_process_seconds": 148.7766342,
+  "sample_metrics": [
+    {
+      "prompt": "",
+      "seed": 2026,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 5,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 3,
+        "kanji": 21,
+        "hiragana": 87,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.4,
+      "distinct_bigram_ratio": 0.7815126050420168,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2027,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 8,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 3,
+        "hiragana": 74,
+        "kanji": 31,
+        "punctuation_symbol": 10,
+        "other": 2
+      },
+      "distinct_char_ratio": 0.39166666666666666,
+      "distinct_bigram_ratio": 0.7394957983193278,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2028,
+      "length": 120,
+      "term_counts": {
+        "藝": 3,
+        "工藝": 3,
+        "美": 0,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 3,
+        "hiragana": 80,
+        "kanji": 26,
+        "punctuation_symbol": 11
+      },
+      "distinct_char_ratio": 0.4583333333333333,
+      "distinct_bigram_ratio": 0.8487394957983193,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2026,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 1,
+        "美": 8,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 1
+      },
+      "kinds": {
+        "hiragana": 78,
+        "kanji": 28,
+        "punctuation_symbol": 12,
+        "space": 2
+      },
+      "distinct_char_ratio": 0.44166666666666665,
+      "distinct_bigram_ratio": 0.8235294117647058,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2027,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 1,
+        "美": 6,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 83,
+        "kanji": 26,
+        "punctuation_symbol": 11
+      },
+      "distinct_char_ratio": 0.4166666666666667,
+      "distinct_bigram_ratio": 0.8151260504201681,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2028,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 1,
+        "美": 1,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 2,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 82,
+        "kanji": 27,
+        "punctuation_symbol": 11
+      },
+      "distinct_char_ratio": 0.48333333333333334,
+      "distinct_bigram_ratio": 0.8487394957983193,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2029,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 6,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 1,
+        "hiragana": 94,
+        "punctuation_symbol": 7,
+        "kanji": 18
+      },
+      "distinct_char_ratio": 0.2833333333333333,
+      "distinct_bigram_ratio": 0.6722689075630253,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2030,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 7,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 1,
+        "hiragana": 82,
+        "kanji": 28,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.36666666666666664,
+      "distinct_bigram_ratio": 0.7478991596638656,
+      "train_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2031,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 8,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 3,
+        "kanji": 37,
+        "hiragana": 74,
+        "punctuation_symbol": 6
+      },
+      "distinct_char_ratio": 0.45,
+      "distinct_bigram_ratio": 0.8403361344537815,
+      "train_overlap": {
+        "longest_match": 11,
+        "matching_windows": 4,
+        "windows": 113,
+        "eight_char_ratio": 0.035398230088495575
+      },
+      "corpus_overlap": {
+        "longest_match": 11,
+        "matching_windows": 4,
+        "windows": 113,
+        "eight_char_ratio": 0.035398230088495575
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2032,
+      "length": 120,
+      "term_counts": {
+        "藝": 3,
+        "工藝": 2,
+        "美": 7,
+        "民藝": 1,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 5,
+        "kanji": 33,
+        "other": 1,
+        "hiragana": 75,
+        "punctuation_symbol": 6
+      },
+      "distinct_char_ratio": 0.43333333333333335,
+      "distinct_bigram_ratio": 0.8151260504201681,
+      "train_overlap": {
+        "longest_match": 9,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      },
+      "corpus_overlap": {
+        "longest_match": 9,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2033,
+      "length": 120,
+      "term_counts": {
+        "藝": 3,
+        "工藝": 3,
+        "美": 5,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 4,
+        "kanji": 30,
+        "hiragana": 79,
+        "punctuation_symbol": 7
+      },
+      "distinct_char_ratio": 0.425,
+      "distinct_bigram_ratio": 0.7563025210084033,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2034,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 3,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 1,
+        "kanji": 35,
+        "hiragana": 75,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.4166666666666667,
+      "distinct_bigram_ratio": 0.8151260504201681,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2035,
+      "length": 120,
+      "term_counts": {
+        "藝": 0,
+        "工藝": 0,
+        "美": 5,
+        "民藝": 0,
+        "民衆": 3,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "kanji": 27,
+        "hiragana": 81,
+        "punctuation_symbol": 12
+      },
+      "distinct_char_ratio": 0.4083333333333333,
+      "distinct_bigram_ratio": 0.7394957983193278,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2036,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 3,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 5,
+        "kanji": 29,
+        "hiragana": 79,
+        "punctuation_symbol": 7
+      },
+      "distinct_char_ratio": 0.43333333333333335,
+      "distinct_bigram_ratio": 0.8151260504201681,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2037,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 4,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 7,
+        "hiragana": 78,
+        "punctuation_symbol": 8,
+        "kanji": 27
+      },
+      "distinct_char_ratio": 0.38333333333333336,
+      "distinct_bigram_ratio": 0.7142857142857143,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2038,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 6,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 5,
+        "kanji": 23,
+        "hiragana": 83,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.36666666666666664,
+      "distinct_bigram_ratio": 0.7647058823529411,
+      "train_overlap": {
+        "longest_match": 9,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      },
+      "corpus_overlap": {
+        "longest_match": 9,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2039,
+      "length": 120,
+      "term_counts": {
+        "藝": 2,
+        "工藝": 2,
+        "美": 3,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 1,
+        "kanji": 21,
+        "hiragana": 89,
+        "punctuation_symbol": 8,
+        "other": 1
+      },
+      "distinct_char_ratio": 0.35833333333333334,
+      "distinct_bigram_ratio": 0.7815126050420168,
+      "train_overlap": {
+        "longest_match": 9,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      },
+      "corpus_overlap": {
+        "longest_match": 9,
+        "matching_windows": 3,
+        "windows": 113,
+        "eight_char_ratio": 0.02654867256637168
+      }
+    },
+    {
+      "prompt": "",
+      "seed": 2040,
+      "length": 120,
+      "term_counts": {
+        "藝": 6,
+        "工藝": 6,
+        "美": 5,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "space": 2,
+        "kanji": 28,
+        "hiragana": 81,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.36666666666666664,
+      "distinct_bigram_ratio": 0.7815126050420168,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2029,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 1,
+        "美": 4,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 87,
+        "punctuation_symbol": 11,
+        "kanji": 22
+      },
+      "distinct_char_ratio": 0.43333333333333335,
+      "distinct_bigram_ratio": 0.8487394957983193,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2030,
+      "length": 120,
+      "term_counts": {
+        "藝": 0,
+        "工藝": 0,
+        "美": 4,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 91,
+        "punctuation_symbol": 10,
+        "kanji": 19
+      },
+      "distinct_char_ratio": 0.35,
+      "distinct_bigram_ratio": 0.7394957983193278,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2031,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 0,
+        "美": 6,
+        "民藝": 1,
+        "民衆": 1,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 84,
+        "kanji": 25,
+        "punctuation_symbol": 9,
+        "space": 2
+      },
+      "distinct_char_ratio": 0.43333333333333335,
+      "distinct_bigram_ratio": 0.8151260504201681,
+      "train_overlap": {
+        "longest_match": 9,
+        "matching_windows": 3,
+        "windows": 113,
+        "eight_char_ratio": 0.02654867256637168
+      },
+      "corpus_overlap": {
+        "longest_match": 9,
+        "matching_windows": 3,
+        "windows": 113,
+        "eight_char_ratio": 0.02654867256637168
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2032,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 3,
+        "美": 6,
+        "民藝": 1,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 82,
+        "kanji": 26,
+        "punctuation_symbol": 10,
+        "space": 2
+      },
+      "distinct_char_ratio": 0.39166666666666666,
+      "distinct_bigram_ratio": 0.7899159663865546,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2033,
+      "length": 120,
+      "term_counts": {
+        "藝": 1,
+        "工藝": 1,
+        "美": 4,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 87,
+        "punctuation_symbol": 9,
+        "kanji": 24
+      },
+      "distinct_char_ratio": 0.4083333333333333,
+      "distinct_bigram_ratio": 0.8319327731092437,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2034,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 2,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 74,
+        "kanji": 34,
+        "punctuation_symbol": 10,
+        "space": 2
+      },
+      "distinct_char_ratio": 0.425,
+      "distinct_bigram_ratio": 0.7983193277310925,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2035,
+      "length": 120,
+      "term_counts": {
+        "藝": 6,
+        "工藝": 6,
+        "美": 2,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 80,
+        "punctuation_symbol": 8,
+        "kanji": 28,
+        "space": 4
+      },
+      "distinct_char_ratio": 0.38333333333333336,
+      "distinct_bigram_ratio": 0.7310924369747899,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2036,
+      "length": 120,
+      "term_counts": {
+        "藝": 3,
+        "工藝": 3,
+        "美": 7,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 75,
+        "kanji": 33,
+        "punctuation_symbol": 8,
+        "space": 4
+      },
+      "distinct_char_ratio": 0.425,
+      "distinct_bigram_ratio": 0.8067226890756303,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 1,
+        "windows": 113,
+        "eight_char_ratio": 0.008849557522123894
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2037,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 2,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "punctuation_symbol": 7,
+        "hiragana": 89,
+        "kanji": 20,
+        "space": 4
+      },
+      "distinct_char_ratio": 0.35833333333333334,
+      "distinct_bigram_ratio": 0.7226890756302521,
+      "train_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 7,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2038,
+      "length": 120,
+      "term_counts": {
+        "藝": 3,
+        "工藝": 3,
+        "美": 10,
+        "民藝": 0,
+        "民衆": 1,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 77,
+        "kanji": 34,
+        "punctuation_symbol": 9
+      },
+      "distinct_char_ratio": 0.38333333333333336,
+      "distinct_bigram_ratio": 0.7226890756302521,
+      "train_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2039,
+      "length": 120,
+      "term_counts": {
+        "藝": 4,
+        "工藝": 4,
+        "美": 3,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 0,
+        "下手物": 0
+      },
+      "kinds": {
+        "hiragana": 78,
+        "kanji": 29,
+        "punctuation_symbol": 10,
+        "other": 1,
+        "space": 2
+      },
+      "distinct_char_ratio": 0.4,
+      "distinct_bigram_ratio": 0.773109243697479,
+      "train_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      },
+      "corpus_overlap": {
+        "longest_match": 6,
+        "matching_windows": 0,
+        "windows": 113,
+        "eight_char_ratio": 0.0
+      }
+    },
+    {
+      "prompt": "民藝",
+      "seed": 2040,
+      "length": 120,
+      "term_counts": {
+        "藝": 5,
+        "工藝": 5,
+        "美": 6,
+        "民藝": 0,
+        "民衆": 0,
+        "自然": 1,
+        "下手物": 1
+      },
+      "kinds": {
+        "hiragana": 78,
+        "kanji": 34,
+        "punctuation_symbol": 8
+      },
+      "distinct_char_ratio": 0.375,
+      "distinct_bigram_ratio": 0.7478991596638656,
+      "train_overlap": {
+        "longest_match": 8,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      },
+      "corpus_overlap": {
+        "longest_match": 8,
+        "matching_windows": 2,
+        "windows": 113,
+        "eight_char_ratio": 0.017699115044247787
+      }
+    }
+  ],
+  "probes": [
+    {
+      "context": "",
+      "term": "藝",
+      "characters": [
+        {
+          "character": "藝",
+          "rank": 143,
+          "probability": 0.0002169899291390186,
+          "log_probability": -8.435659614998379,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        }
+      ],
+      "log_probability": -8.435659614998379,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "",
+      "term": "工藝",
+      "characters": [
+        {
+          "character": "工",
+          "rank": 13,
+          "probability": 0.0026448994764390926,
+          "log_probability": -5.935122219521085,
+          "in_top_k": true,
+          "sampling_probability": 0.0008610585355199873
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.873423315692826,
+          "log_probability": -0.13533494296660314,
+          "in_top_k": true,
+          "sampling_probability": 0.9784693717956543
+        }
+      ],
+      "log_probability": -6.0704571624876875,
+      "sampling_probability": 0.0008425194043295281
+    },
+    {
+      "context": "",
+      "term": "美",
+      "characters": [
+        {
+          "character": "美",
+          "rank": 70,
+          "probability": 0.0004381019564234191,
+          "log_probability": -7.733058897453824,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        }
+      ],
+      "log_probability": -7.733058897453824,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "",
+      "term": "民藝",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 30,
+          "probability": 0.001136731405144907,
+          "log_probability": -6.7795983233037385,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.43714006979765424,
+          "log_probability": -0.8275016093912284,
+          "in_top_k": true,
+          "sampling_probability": 0.5990634560585022
+        }
+      ],
+      "log_probability": -7.607099932694966,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "",
+      "term": "民衆",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 30,
+          "probability": 0.001136731405144907,
+          "log_probability": -6.7795983233037385,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "衆",
+          "rank": 2,
+          "probability": 0.2522920297720429,
+          "log_probability": -1.3771680141153495,
+          "in_top_k": true,
+          "sampling_probability": 0.3013536036014557
+        }
+      ],
+      "log_probability": -8.156766337419088,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "",
+      "term": "自然",
+      "characters": [
+        {
+          "character": "自",
+          "rank": 132,
+          "probability": 0.00023674672695468146,
+          "log_probability": -8.34851965089468,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "然",
+          "rank": 1,
+          "probability": 0.3154585863148731,
+          "log_probability": -1.1537278692779556,
+          "in_top_k": true,
+          "sampling_probability": 0.4407583773136139
+        }
+      ],
+      "log_probability": -9.502247520172636,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "",
+      "term": "下手物",
+      "characters": [
+        {
+          "character": "下",
+          "rank": 37,
+          "probability": 0.0009283255195381235,
+          "log_probability": -6.982128111321011,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "手",
+          "rank": 1,
+          "probability": 0.3523187650577737,
+          "log_probability": -1.0432189306260424,
+          "in_top_k": true,
+          "sampling_probability": 0.627772331237793
+        },
+        {
+          "character": "物",
+          "rank": 1,
+          "probability": 0.3515307223071711,
+          "log_probability": -1.0454581681165334,
+          "in_top_k": true,
+          "sampling_probability": 0.5248998403549194
+        }
+      ],
+      "log_probability": -9.070805210063588,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "民藝",
+      "term": "藝",
+      "characters": [
+        {
+          "character": "藝",
+          "rank": 12,
+          "probability": 0.012704794405254436,
+          "log_probability": -4.365775844532644,
+          "in_top_k": true,
+          "sampling_probability": 0.008296983316540718
+        }
+      ],
+      "log_probability": -4.365775844532644,
+      "sampling_probability": 0.008296983316540718
+    },
+    {
+      "context": "民藝",
+      "term": "工藝",
+      "characters": [
+        {
+          "character": "工",
+          "rank": 11,
+          "probability": 0.014862708391586587,
+          "log_probability": -4.208899995762502,
+          "in_top_k": true,
+          "sampling_probability": 0.01009446196258068
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.915646740164941,
+          "log_probability": -0.08812464353372779,
+          "in_top_k": true,
+          "sampling_probability": 0.9870539307594299
+        }
+      ],
+      "log_probability": -4.297024639296231,
+      "sampling_probability": 0.00996377835906681
+    },
+    {
+      "context": "民藝",
+      "term": "美",
+      "characters": [
+        {
+          "character": "美",
+          "rank": 7,
+          "probability": 0.024641508801605053,
+          "log_probability": -3.7033229083601586,
+          "in_top_k": true,
+          "sampling_probability": 0.01899086870253086
+        }
+      ],
+      "log_probability": -3.7033229083601586,
+      "sampling_probability": 0.01899086870253086
+    },
+    {
+      "context": "民藝",
+      "term": "民藝",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 41,
+          "probability": 0.0011012074907518637,
+          "log_probability": -6.811347982365286,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.5255800297136166,
+          "log_probability": -0.6432528077511972,
+          "in_top_k": true,
+          "sampling_probability": 0.6127641797065735
+        }
+      ],
+      "log_probability": -7.454600790116483,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "民藝",
+      "term": "民衆",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 41,
+          "probability": 0.0011012074907518637,
+          "log_probability": -6.811347982365286,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "衆",
+          "rank": 2,
+          "probability": 0.34610496602648055,
+          "log_probability": -1.0610131799130624,
+          "in_top_k": true,
+          "sampling_probability": 0.36350008845329285
+        }
+      ],
+      "log_probability": -7.872361162278348,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "民藝",
+      "term": "自然",
+      "characters": [
+        {
+          "character": "自",
+          "rank": 39,
+          "probability": 0.0015533628783075595,
+          "log_probability": -6.467333099323904,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "然",
+          "rank": 1,
+          "probability": 0.39853033311690245,
+          "log_probability": -0.9199716654130735,
+          "in_top_k": true,
+          "sampling_probability": 0.546687662601471
+        }
+      ],
+      "log_probability": -7.387304764736977,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "民藝",
+      "term": "下手物",
+      "characters": [
+        {
+          "character": "下",
+          "rank": 130,
+          "probability": 0.00014290462947994957,
+          "log_probability": -8.853333076912557,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "手",
+          "rank": 1,
+          "probability": 0.38157337613912595,
+          "log_probability": -0.9634521108694252,
+          "in_top_k": true,
+          "sampling_probability": 0.6534388661384583
+        },
+        {
+          "character": "物",
+          "rank": 1,
+          "probability": 0.37707900728574173,
+          "log_probability": -0.9753005450933224,
+          "in_top_k": true,
+          "sampling_probability": 0.565104067325592
+        }
+      ],
+      "log_probability": -10.792085732875305,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工",
+      "term": "藝",
+      "characters": [
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.873423315692826,
+          "log_probability": -0.13533494296660314,
+          "in_top_k": true,
+          "sampling_probability": 0.9784693717956543
+        }
+      ],
+      "log_probability": -0.13533494296660314,
+      "sampling_probability": 0.9784693717956543
+    },
+    {
+      "context": "工",
+      "term": "工藝",
+      "characters": [
+        {
+          "character": "工",
+          "rank": 7,
+          "probability": 0.005398169320967932,
+          "log_probability": -5.221695397525929,
+          "in_top_k": true,
+          "sampling_probability": 0.001695604412816465
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.8763158901347686,
+          "log_probability": -0.13202864787148955,
+          "in_top_k": true,
+          "sampling_probability": 0.9783516526222229
+        }
+      ],
+      "log_probability": -5.353724045397419,
+      "sampling_probability": 0.0016588973794725223
+    },
+    {
+      "context": "工",
+      "term": "美",
+      "characters": [
+        {
+          "character": "美",
+          "rank": 10,
+          "probability": 0.003310543879523051,
+          "log_probability": -5.710642789035939,
+          "in_top_k": true,
+          "sampling_probability": 0.0009202178916893899
+        }
+      ],
+      "log_probability": -5.710642789035939,
+      "sampling_probability": 0.0009202178916893899
+    },
+    {
+      "context": "工",
+      "term": "民藝",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 45,
+          "probability": 0.0004596080343215533,
+          "log_probability": -7.6851365310250745,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "藝",
+          "rank": 2,
+          "probability": 0.28255198442816326,
+          "log_probability": -1.2638927296495348,
+          "in_top_k": true,
+          "sampling_probability": 0.3553948700428009
+        }
+      ],
+      "log_probability": -8.94902926067461,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工",
+      "term": "民衆",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 45,
+          "probability": 0.0004596080343215533,
+          "log_probability": -7.6851365310250745,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "衆",
+          "rank": 1,
+          "probability": 0.39051715588715163,
+          "log_probability": -0.9402833775377184,
+          "in_top_k": true,
+          "sampling_probability": 0.5325841903686523
+        }
+      ],
+      "log_probability": -8.625419908562794,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工",
+      "term": "自然",
+      "characters": [
+        {
+          "character": "自",
+          "rank": 93,
+          "probability": 0.00015870504708829735,
+          "log_probability": -8.74846312823882,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "然",
+          "rank": 1,
+          "probability": 0.37039044857406284,
+          "log_probability": -0.993197563329685,
+          "in_top_k": true,
+          "sampling_probability": 0.5348305106163025
+        }
+      ],
+      "log_probability": -9.741660691568505,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工",
+      "term": "下手物",
+      "characters": [
+        {
+          "character": "下",
+          "rank": 41,
+          "probability": 0.000538825595168859,
+          "log_probability": -7.526118610530995,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "手",
+          "rank": 1,
+          "probability": 0.3278075800620606,
+          "log_probability": -1.11532848889443,
+          "in_top_k": true,
+          "sampling_probability": 0.5687471032142639
+        },
+        {
+          "character": "物",
+          "rank": 1,
+          "probability": 0.413429978272187,
+          "log_probability": -0.8832671179819737,
+          "in_top_k": true,
+          "sampling_probability": 0.6175791621208191
+        }
+      ],
+      "log_probability": -9.524714217407398,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工藝の",
+      "term": "藝",
+      "characters": [
+        {
+          "character": "藝",
+          "rank": 459,
+          "probability": 0.00024552632601276445,
+          "log_probability": -8.312106382211002,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        }
+      ],
+      "log_probability": -8.312106382211002,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工藝の",
+      "term": "工藝",
+      "characters": [
+        {
+          "character": "工",
+          "rank": 4,
+          "probability": 0.02120750559451504,
+          "log_probability": -3.8534001224835253,
+          "in_top_k": true,
+          "sampling_probability": 0.04884837567806244
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.8725535596109886,
+          "log_probability": -0.13633124041599526,
+          "in_top_k": true,
+          "sampling_probability": 0.9781208634376526
+        }
+      ],
+      "log_probability": -3.9897313628995206,
+      "sampling_probability": 0.04777961539575326
+    },
+    {
+      "context": "工藝の",
+      "term": "美",
+      "characters": [
+        {
+          "character": "美",
+          "rank": 2,
+          "probability": 0.06369377539055189,
+          "log_probability": -2.753668438752446,
+          "in_top_k": true,
+          "sampling_probability": 0.19313423335552216
+        }
+      ],
+      "log_probability": -2.753668438752446,
+      "sampling_probability": 0.19313423335552216
+    },
+    {
+      "context": "工藝の",
+      "term": "民藝",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 43,
+          "probability": 0.00447412533147743,
+          "log_probability": -5.4094444030125475,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "藝",
+          "rank": 2,
+          "probability": 0.22530138908571942,
+          "log_probability": -1.4903162660692946,
+          "in_top_k": true,
+          "sampling_probability": 0.2776859402656555
+        }
+      ],
+      "log_probability": -6.899760669081842,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工藝の",
+      "term": "民衆",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 43,
+          "probability": 0.00447412533147743,
+          "log_probability": -5.4094444030125475,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "衆",
+          "rank": 1,
+          "probability": 0.42279802355118823,
+          "log_probability": -0.8608606996630446,
+          "in_top_k": true,
+          "sampling_probability": 0.6099092960357666
+        }
+      ],
+      "log_probability": -6.270305102675592,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工藝の",
+      "term": "自然",
+      "characters": [
+        {
+          "character": "自",
+          "rank": 31,
+          "probability": 0.005704069999749826,
+          "log_probability": -5.166575323899541,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "然",
+          "rank": 1,
+          "probability": 0.3171203517515664,
+          "log_probability": -1.1484739186346256,
+          "in_top_k": true,
+          "sampling_probability": 0.48964598774909973
+        }
+      ],
+      "log_probability": -6.315049242534166,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "工藝の",
+      "term": "下手物",
+      "characters": [
+        {
+          "character": "下",
+          "rank": 125,
+          "probability": 0.0014310305845816574,
+          "log_probability": -6.549360405762944,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "手",
+          "rank": 1,
+          "probability": 0.40829177254241034,
+          "log_probability": -0.8957732313803017,
+          "in_top_k": true,
+          "sampling_probability": 0.7116097211837769
+        },
+        {
+          "character": "物",
+          "rank": 1,
+          "probability": 0.3959069698595143,
+          "log_probability": -0.9265760199239483,
+          "in_top_k": true,
+          "sampling_probability": 0.5923560857772827
+        }
+      ],
+      "log_probability": -8.371709657067194,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "その",
+      "term": "藝",
+      "characters": [
+        {
+          "character": "藝",
+          "rank": 474,
+          "probability": 0.0002453110943053681,
+          "log_probability": -8.31298338022412,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        }
+      ],
+      "log_probability": -8.31298338022412,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "その",
+      "term": "工藝",
+      "characters": [
+        {
+          "character": "工",
+          "rank": 13,
+          "probability": 0.01146364551539178,
+          "log_probability": -4.468574510480773,
+          "in_top_k": true,
+          "sampling_probability": 0.023313550278544426
+        },
+        {
+          "character": "藝",
+          "rank": 1,
+          "probability": 0.8641528444715739,
+          "log_probability": -0.14600562250004837,
+          "in_top_k": true,
+          "sampling_probability": 0.9754088521003723
+        }
+      ],
+      "log_probability": -4.614580132980821,
+      "sampling_probability": 0.022740243315579334
+    },
+    {
+      "context": "その",
+      "term": "美",
+      "characters": [
+        {
+          "character": "美",
+          "rank": 2,
+          "probability": 0.04662131597321066,
+          "log_probability": -3.0656974181193224,
+          "in_top_k": true,
+          "sampling_probability": 0.1346435695886612
+        }
+      ],
+      "log_probability": -3.0656974181193224,
+      "sampling_probability": 0.1346435695886612
+    },
+    {
+      "context": "その",
+      "term": "民藝",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 60,
+          "probability": 0.002907706973712377,
+          "log_probability": -5.840390489961516,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "藝",
+          "rank": 2,
+          "probability": 0.2478710754119033,
+          "log_probability": -1.3948465251998305,
+          "in_top_k": true,
+          "sampling_probability": 0.3155086934566498
+        }
+      ],
+      "log_probability": -7.2352370151613465,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "その",
+      "term": "民衆",
+      "characters": [
+        {
+          "character": "民",
+          "rank": 60,
+          "probability": 0.002907706973712377,
+          "log_probability": -5.840390489961516,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "衆",
+          "rank": 1,
+          "probability": 0.40304992958884844,
+          "log_probability": -0.9086948299483656,
+          "in_top_k": true,
+          "sampling_probability": 0.5793319344520569
+        }
+      ],
+      "log_probability": -6.749085319909882,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "その",
+      "term": "自然",
+      "characters": [
+        {
+          "character": "自",
+          "rank": 32,
+          "probability": 0.005487956322038427,
+          "log_probability": -5.2051993474024645,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "然",
+          "rank": 1,
+          "probability": 0.3004092845814816,
+          "log_probability": -1.2026094521747026,
+          "in_top_k": true,
+          "sampling_probability": 0.4356958270072937
+        }
+      ],
+      "log_probability": -6.407808799577167,
+      "sampling_probability": 0.0
+    },
+    {
+      "context": "その",
+      "term": "下手物",
+      "characters": [
+        {
+          "character": "下",
+          "rank": 129,
+          "probability": 0.0013701491027928005,
+          "log_probability": -6.592835710908782,
+          "in_top_k": false,
+          "sampling_probability": 0.0
+        },
+        {
+          "character": "手",
+          "rank": 1,
+          "probability": 0.38338341617326127,
+          "log_probability": -0.9587197039402663,
+          "in_top_k": true,
+          "sampling_probability": 0.6872938275337219
+        },
+        {
+          "character": "物",
+          "rank": 1,
+          "probability": 0.35123111329758033,
+          "log_probability": -1.0463108297511399,
+          "in_top_k": true,
+          "sampling_probability": 0.5295050144195557
+        }
+      ],
+      "log_probability": -8.597866244600187,
+      "sampling_probability": 0.0
+    }
+  ],
+  "cpu_rss_bytes": 396984320,
+  "cpu_peak_rss_bytes": 404836352,
+  "gpu_memory_bytes": null
+}

@@ -1,0 +1,24 @@
+{
+  "reference": "seed-s-phase0b",
+  "comparison": "seed-s-042",
+  "observations": [
+    {
+      "step": 0,
+      "phase0b_weights_sha256": "049052daf94294b9831b9522a739eb702a846b7f50b50f498c79cb4f7260cd89",
+      "phase1_weights_sha256": "049052daf94294b9831b9522a739eb702a846b7f50b50f498c79cb4f7260cd89",
+      "weights_equal": true,
+      "loss_equal": true,
+      "eval_offsets_equal": true,
+      "legacy_samples_equal": true
+    },
+    {
+      "step": 50,
+      "phase0b_weights_sha256": "8605d19264242c0b81e19e77729be03143e4faccd0590f839f9e6b5c4986178f",
+      "phase1_weights_sha256": "8605d19264242c0b81e19e77729be03143e4faccd0590f839f9e6b5c4986178f",
+      "weights_equal": true,
+      "loss_equal": true,
+      "eval_offsets_equal": true,
+      "legacy_samples_equal": true
+    }
+  ]
+}

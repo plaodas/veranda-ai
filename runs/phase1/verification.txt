@@ -1,0 +1,37 @@
+test_preprocess_removes_annotations_and_retains_author_text (test_phase0a.DataTests.test_preprocess_removes_annotations_and_retains_author_text) ... ok
+test_raw_and_derived_files_are_reproducible (test_phase0a.DataTests.test_raw_and_derived_files_are_reproducible) ... ok
+test_split_covers_text_and_vocabulary_is_train_only (test_phase0a.DataTests.test_split_covers_text_and_vocabulary_is_train_only) ... ok
+test_unclassified_annotation_reports_source_line (test_phase0a.DataTests.test_unclassified_annotation_reports_source_line) ... ok
+test_windows_keep_the_next_character_in_each_section (test_phase0a.DataTests.test_windows_keep_the_next_character_in_each_section) ... ok
+test_attention_is_causal (test_phase0a.ModelTests.test_attention_is_causal) ... ok
+test_generation_repeats_for_all_three_seeds (test_phase0a.ModelTests.test_generation_repeats_for_all_three_seeds) ... ok
+test_seed_initialization_and_parameter_count (test_phase0a.ModelTests.test_seed_initialization_and_parameter_count) ... ok
+test_time_limit_saves_step_zero (test_phase0a.ModelTests.test_time_limit_saves_step_zero) ... ok
+test_train_saves_step_zero_and_final_then_generate_with_bundle_only (test_phase0a.ModelTests.test_train_saves_step_zero_and_final_then_generate_with_bundle_only) ... ok
+test_validation_loss_counts_only_known_targets_in_primary_metric (test_phase0a.ModelTests.test_validation_loss_counts_only_known_targets_in_primary_metric) ... ok
+test_committed_tampering_is_detected (test_phase0b.CheckpointTests.test_committed_tampering_is_detected) ... ok
+test_continuous_and_interrupted_50_updates_match (test_phase0b.CheckpointTests.test_continuous_and_interrupted_50_updates_match) ... ok
+test_incomplete_staging_is_ignored_and_resume_uses_last_commit (test_phase0b.CheckpointTests.test_incomplete_staging_is_ignored_and_resume_uses_last_commit) ... ok
+test_run_lock_and_time_limit (test_phase0b.CheckpointTests.test_run_lock_and_time_limit) ... ok
+test_exact_metrics_and_duplicate_windows (test_phase0b.OverlapTests.test_exact_metrics_and_duplicate_windows) ... ok
+test_longest_match_against_brute_force (test_phase0b.OverlapTests.test_longest_match_against_brute_force) ... ok
+test_real_text_windows_respect_section_boundaries (test_phase0b.OverlapTests.test_real_text_windows_respect_section_boundaries) ... ok
+test_batch_order_matches_the_legacy_tensor (test_phase1.Phase1Tests.test_batch_order_matches_the_legacy_tensor) ... ok
+test_blind_form_does_not_show_generation_seeds (test_phase1.Phase1Tests.test_blind_form_does_not_show_generation_seeds) ... ok
+test_initialization_only_uses_the_designated_seed (test_phase1.Phase1Tests.test_initialization_only_uses_the_designated_seed) ... ok
+test_legacy_reference_is_verified_without_writing_to_it (test_phase1.Phase1Tests.test_legacy_reference_is_verified_without_writing_to_it) ... ok
+test_metrics_and_probe (test_phase1.Phase1Tests.test_metrics_and_probe) ... ok
+test_resume_recovery_and_observation_do_not_change_training (test_phase1.Phase1Tests.test_resume_recovery_and_observation_do_not_change_training) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 21.709s
+
+OK
+Session complete: step 50 (max_steps)
+Legacy comparison at Step 0: {'weights': True, 'fixed windows': True, 'loss': True, 'legacy generation': True}
+Legacy comparison at Step 50: {'weights': True, 'fixed windows': True, 'loss': True, 'legacy generation': True}
+Session complete: step 5000 (max_steps)
+Session complete: step 5000 (max_steps)
+Session complete: step 5000 (max_steps)
+Continuous run through Step 5000 matches the Step-50-resumed run across all eight observations.
+Phase 0 tracked files unchanged.

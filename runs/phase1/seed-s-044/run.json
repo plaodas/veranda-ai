@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "individual_id": "seed-s-044",
+  "initialization_seed": 44,
+  "initialization": "normal(mean=0,std=0.02) and LayerNorm defaults",
+  "parent_individual": null,
+  "model": {
+    "vocab_size": 1890,
+    "width": 40,
+    "heads": 4,
+    "layers": 1,
+    "context": 64
+  },
+  "parameter_count": 97600,
+  "phase1_definition_sha256": "094a6db0b04f4202bc51e86f74e95d9f64be7b9ff2fbd69299e60ebe352b4f07",
+  "batch_table_sha256": "3e8e2288f00f987f4bd40a13bc5d5cebbd579da0337f7ec767ade168b3c9d394",
+  "started_at": "2026-11-28T13:19:10.821944+09:00",
+  "git_head": "4794594dc39776a42e51ca0c73e60f371cb3a87e"
+}

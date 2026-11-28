@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img">
+<title>Known-character validation loss</title>
+<rect width="100%" height="100%" fill="#fbfbf8"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="34" font-size="23" text-anchor="start" fill="#242d36">Known-character validation loss</text>
+<text x="30" y="64" font-size="13" text-anchor="start" fill="#242d36">Cross-entropy (nats)</text>
+<path d="M88 350.0H795" stroke="#d8dbd8"/>
+<text x="78" y="354.0" font-size="13" text-anchor="end" fill="#242d36">0</text>
+<path d="M88 286.0H795" stroke="#d8dbd8"/>
+<text x="78" y="290.0" font-size="13" text-anchor="end" fill="#242d36">2</text>
+<path d="M88 222.0H795" stroke="#d8dbd8"/>
+<text x="78" y="226.0" font-size="13" text-anchor="end" fill="#242d36">4</text>
+<path d="M88 158.0H795" stroke="#d8dbd8"/>
+<text x="78" y="162.0" font-size="13" text-anchor="end" fill="#242d36">6</text>
+<path d="M88 94.0H795" stroke="#d8dbd8"/>
+<text x="78" y="98.0" font-size="13" text-anchor="end" fill="#242d36">8</text>
+<text x="88.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">0</text>
+<text x="189.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">50</text>
+<text x="290.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">100</text>
+<text x="391.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">200</text>
+<text x="492.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">500</text>
+<text x="593.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">1,000</text>
+<text x="694.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">2,000</text>
+<text x="795.0" y="373" font-size="13" text-anchor="middle" fill="#242d36">5,000</text>
+<text x="441.5" y="404" font-size="13" text-anchor="middle" fill="#242d36">Step · evenly spaced observations</text>
+<polyline points="88.0,108.6 189.0,129.3 290.0,149.0 391.0,173.1 492.0,189.7 593.0,200.4 694.0,206.5 795.0,210.7" fill="none" stroke="#276b99" stroke-width="2.2"/>
+<circle cx="88.0" cy="108.6" r="3.5" fill="#276b99"/>
+<circle cx="189.0" cy="129.3" r="3.5" fill="#276b99"/>
+<circle cx="290.0" cy="149.0" r="3.5" fill="#276b99"/>
+<circle cx="391.0" cy="173.1" r="3.5" fill="#276b99"/>
+<circle cx="492.0" cy="189.7" r="3.5" fill="#276b99"/>
+<circle cx="593.0" cy="200.4" r="3.5" fill="#276b99"/>
+<circle cx="694.0" cy="206.5" r="3.5" fill="#276b99"/>
+<circle cx="795.0" cy="210.7" r="3.5" fill="#276b99"/>
+<text x="280" y="64" font-size="13" text-anchor="middle" fill="#276b99">seed-s-042</text>
+<polyline points="88.0,108.6 189.0,128.8 290.0,148.4 391.0,173.2 492.0,191.4 593.0,199.5 694.0,205.3 795.0,210.9" fill="none" stroke="#a44325" stroke-width="2.2"/>
+<circle cx="88.0" cy="108.6" r="3.5" fill="#a44325"/>
+<circle cx="189.0" cy="128.8" r="3.5" fill="#a44325"/>
+<circle cx="290.0" cy="148.4" r="3.5" fill="#a44325"/>
+<circle cx="391.0" cy="173.2" r="3.5" fill="#a44325"/>
+<circle cx="492.0" cy="191.4" r="3.5" fill="#a44325"/>
+<circle cx="593.0" cy="199.5" r="3.5" fill="#a44325"/>
+<circle cx="694.0" cy="205.3" r="3.5" fill="#a44325"/>
+<circle cx="795.0" cy="210.9" r="3.5" fill="#a44325"/>
+<text x="430" y="64" font-size="13" text-anchor="middle" fill="#a44325">seed-s-043</text>
+<polyline points="88.0,108.5 189.0,131.0 290.0,150.4 391.0,173.8 492.0,189.0 593.0,199.4 694.0,206.2 795.0,209.3" fill="none" stroke="#35734c" stroke-width="2.2"/>
+<circle cx="88.0" cy="108.5" r="3.5" fill="#35734c"/>
+<circle cx="189.0" cy="131.0" r="3.5" fill="#35734c"/>
+<circle cx="290.0" cy="150.4" r="3.5" fill="#35734c"/>
+<circle cx="391.0" cy="173.8" r="3.5" fill="#35734c"/>
+<circle cx="492.0" cy="189.0" r="3.5" fill="#35734c"/>
+<circle cx="593.0" cy="199.4" r="3.5" fill="#35734c"/>
+<circle cx="694.0" cy="206.2" r="3.5" fill="#35734c"/>
+<circle cx="795.0" cy="209.3" r="3.5" fill="#35734c"/>
+<text x="580" y="64" font-size="13" text-anchor="middle" fill="#35734c">seed-s-044</text>
+</g></svg>
